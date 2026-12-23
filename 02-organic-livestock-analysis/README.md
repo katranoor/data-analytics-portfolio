@@ -42,4 +42,4 @@ This exercise helped me practise combining logical functions and conditional for
 
 ## Project File
 
-[Open the analysis in Google Sheets]https://docs.google.com/spreadsheets/d/1ZVZAsNyoyCDYo9pmy8TD-yOaGDAGGBok/edit?usp=sharing&ouid=106094294360564571392&rtpof=true&sd=true
+[Open the analysis in Google Sheets](https://docs.google.com/spreadsheets/d/1ZVZAsNyoyCDYo9pmy8TD-yOaGDAGGBok/edit?usp=sharing&ouid=106094294360564571392&rtpof=true&sd=true)
